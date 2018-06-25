@@ -70,6 +70,19 @@ void setup() {
   pinMode(porta18, OUTPUT);
   pinMode(porta19, OUTPUT);
   pinMode(porta20, OUTPUT);
+  pinMode(porta21, OUTPUT);
+  pinMode(porta22, OUTPUT);
+  pinMode(porta23, OUTPUT);
+  pinMode(porta24, OUTPUT);
+  pinMode(porta25, OUTPUT);
+  pinMode(porta26, OUTPUT);
+  pinMode(porta27, OUTPUT);
+  pinMode(porta28, OUTPUT);
+  pinMode(porta29, OUTPUT);
+  pinMode(porta30, OUTPUT);
+  pinMode(porta31, OUTPUT);
+  pinMode(porta32, OUTPUT);
+  
 
 byte mac[] = {
   0xDE, 0xAD, 0xBE, 0xEF, 0xFE, 0xED
@@ -244,7 +257,31 @@ void loop() {
               digitalWrite(porta24, LOW);
             }
             
-
+        else if(c[0] == 'd' && c[1] == '25'){
+              digitalWrite(porta25, LOW);
+            }
+            else if(c[0] == 'd' && c[1] == '26'){
+              digitalWrite(porta26, LOW);
+            }
+            else if(c[0] == 'd' && c[1] == '27'){
+              digitalWrite(porta27, LOW);
+            }
+            else if(c[0] == 'd' && c[1] == '28'){
+              digitalWrite(porta28, LOW);
+            }
+            else if(c[0] == 'd' && c[1] == '29'){
+              digitalWrite(porta29, LOW);
+            }
+            else if(c[0] == 'd' && c[1] == '30'){
+              digitalWrite(porta30, LOW);
+            }
+            else if(c[0] == 'd' && c[1] == '31'){
+              digitalWrite(porta30, LOW);
+            }
+            else if(c[0] == 'd' && c[1] == '32'){
+              digitalWrite(porta30, LOW);
+            }
+            
     
 
 
@@ -274,7 +311,77 @@ void loop() {
                                                                                   else if(c[0] == 'l' && c[1] == '8'){
                                                                                     digitalWrite(porta8, HIGH);
                                                                                        }
-                                                                                            
+                                                                                               else if(c[0] == 'd' && c[1] == '10'){
+              digitalWrite(porta10, HIGH);
+              
+            }
+              else if(c[0] == 'd' && c[1] == '11'){
+              digitalWrite(porta11, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '12'){
+              digitalWrite(porta12, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '13'){
+              digitalWrite(porta13, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '14'){
+              digitalWrite(porta14, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '15'){
+              digitalWrite(porta15, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '16'){
+              digitalWrite(porta16, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '17'){
+              digitalWrite(porta17, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '18'){
+              digitalWrite(porta18, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '19'){
+              digitalWrite(porta19, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '20'){
+              digitalWrite(porta20, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '21'){
+              digitalWrite(porta21, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '22'){
+              digitalWrite(porta22, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '23'){
+              digitalWrite(porta23, HIGH);
+            }
+                        else if(c[0] == 'd' && c[1] == '24'){
+              digitalWrite(porta24, HIGH);
+            }
+            
+        else if(c[0] == 'd' && c[1] == '25'){
+              digitalWrite(porta25, HIGH);
+            }
+            else if(c[0] == 'd' && c[1] == '26'){
+              digitalWrite(porta26, HIGH);
+            }
+            else if(c[0] == 'd' && c[1] == '27'){
+              digitalWrite(porta27, HIGH);
+            }
+            else if(c[0] == 'd' && c[1] == '28'){
+              digitalWrite(porta28, HIGH);
+            }
+            else if(c[0] == 'd' && c[1] == '29'){
+              digitalWrite(porta29, HIGH);
+            }
+            else if(c[0] == 'd' && c[1] == '30'){
+              digitalWrite(porta30, HIGH);
+            }
+            else if(c[0] == 'd' && c[1] == '31'){
+              digitalWrite(porta30, HIGH);
+            }
+            else if(c[0] == 'd' && c[1] == '32'){
+              digitalWrite(porta30, HIGH);
+            }                                                                                           
 
 
      
@@ -284,5 +391,4 @@ void loop() {
 
   }
 }
-
 
